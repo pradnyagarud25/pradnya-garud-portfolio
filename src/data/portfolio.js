@@ -439,6 +439,25 @@ export const showcase = [
 // ============================================================
 
 export const experience = [
+  {
+    title: 'PHP Software Developer',
+
+    company: 'Cosine Technologies LLP, Mumbai (Remote)',
+
+    period: 'November 2026 – Present',
+
+    points: [
+      'Develop and maintain enterprise web applications using PHP, CodeIgniter, Angular and MS SQL Server.',
+
+      'Build responsive interfaces using Angular, JavaScript, jQuery, HTML5, CSS3 and Bootstrap; add dynamic features using AJAX.',
+
+      'Integrate SharePoint with web applications to retrieve and manage data from SharePoint lists and APIs.',
+
+      'Create and optimize SQL queries, stored procedures and database operations to improve application performance.',
+
+      'Take part in requirement analysis, testing, deployment, bug fixing and production support.',
+    ],
+  },
 
   {
     title: 'PHP / Angular Developer',
@@ -446,28 +465,20 @@ export const experience = [
     company:
       'Microlink Infrastructure Management Pvt Ltd, Mumbai (Remote)',
 
-    period: 'April 2026 – Oct 2026',
+    period: 'April 2026 – October 2026',
 
     points: [
+      'Developed and maintained enterprise web applications using PHP, Laravel, CodeIgniter, Angular, ASP.NET MVC and MS SQL Server.',
 
-      'Develop and maintain enterprise web applications using PHP, Laravel, CodeIgniter, Angular, ASP.NET MVC and MS SQL Server.',
+      'Built responsive interfaces with Angular, JavaScript, jQuery, HTML, CSS and Bootstrap; added dynamic features using AJAX.',
 
-      'Build responsive interfaces using Angular, JavaScript, jQuery, HTML, CSS and Bootstrap with dynamic features using AJAX.',
+      'Integrated SharePoint lists and APIs to fetch and manage application data.',
 
-      'Create UI/UX designs, wireframes and interactive prototypes using Figma and translate designs into responsive web interfaces.',
+      'Wrote and optimized SQL queries and database operations to improve system performance.',
 
-      'Integrate SharePoint lists and APIs to fetch, manage and synchronize application data.',
-
-      'Develop and optimize SQL queries, stored procedures and database operations.',
-
-      'Work on enterprise workflows, validations, dashboards, reports and master management modules.',
-
-      'Perform functional testing, UAT testing, regression testing and verification of fixes.',
-
-      'Take part in requirement analysis, UAT deployment, production deployment, bug fixing and production support.',
+      'Took part in requirement analysis, testing, deployment, bug fixing and production support.',
     ],
   },
-
 
   {
     title: 'PHP / Web Developer',
@@ -478,24 +489,16 @@ export const experience = [
     period: 'Jan 2024 – March 2026',
 
     points: [
-
       'Designed and developed responsive websites and web-based business applications using PHP, MySQL, SQL Server, HTML, CSS, Bootstrap and jQuery.',
 
-      'Developed frontend and backend modules based on business requirements.',
+      'Handled the complete project life cycle: requirement analysis, development, database design, testing and deployment.',
 
-      'Worked on database design, SQL queries and application data management.',
+      'Collaborated with cross-functional teams on front-end and back-end development.',
 
-      'Created responsive UI layouts and improved cross-browser and cross-device compatibility.',
-
-      'Handled the complete project lifecycle including requirement analysis, development, testing and deployment.',
-
-      'Worked with clients and cross-functional teams to understand requirements and deliver application features.',
-
-      'Fixed application bugs, UI issues and production-related problems.',
+      'Fixed cross-browser and cross-device issues to ensure a consistent user experience.',
     ],
   },
-]
-
+];
 
 // ============================================================
 // QA / TESTING
